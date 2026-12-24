@@ -4,6 +4,8 @@ A translated inspection report can still tell you to remeasure a hole after the 
 
 Translate scanned documents, Word files, Excel workbooks and PowerPoint presentations using the [CLI](https://www.npmjs.com/package/@getlinnk/cli). For a completed job, ask your assistant to retrieve the file by ID. Layout can change. Check labels, numbers and images before sharing.
 
+[Watch the 40-second walkthrough](https://youtu.be/UcFZzIDsdXg) · [Open the recovery guide and both PDFs](https://linnk.ai/support/recover-pdf-photos/)
+
 ## Connect to the hosted server
 
 Use `https://mcp.linnk.ai/mcp` in a compatible remote MCP client and sign in through the browser. [Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.LinnkLabs%2Flinnk/versions/latest) · [Assistant guide](https://linnk.ai/agents.md)

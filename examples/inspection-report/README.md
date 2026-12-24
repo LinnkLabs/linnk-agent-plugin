@@ -2,6 +2,8 @@
 
 If the file came from Linnk, check the completed job for a second copy before you upload it again. A translated PDF can include the right instructions and still leave you wondering which part to check.
 
+[Watch the 40-second walkthrough](https://youtu.be/UcFZzIDsdXg) · [Open the recovery guide and both PDFs](https://linnk.ai/support/recover-pdf-photos/) · [Download the video and English captions](https://github.com/LinnkLabs/linnk-agent-plugin/releases/tag/v0.1.1)
+
 ## Can you identify the hole that needs measuring again?
 
 Open these two files from a single English translation of a fictional Chinese inspection report. No account is needed to inspect the PDFs.
