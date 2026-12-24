@@ -1,12 +1,12 @@
-# Linnk for AI agents: translate documents with the layout intact
+# Linnk document translation for AI assistants
 
-Your agent can read a PDF, but it cannot hand back a translated PDF that still looks like the original.
-Linnk does that part. Give it a PDF, Word, Excel, PowerPoint or scanned file and a target language, and
-it returns a new file in the same format with the layout, tables, formulas and images where they were.
-The document's text never passes through the agent's conversation: Linnk returns a file and a preview link.
+A translated inspection report can still tell you to remeasure a hole after the photo disappears. [Compare the two PDFs from one job](examples/inspection-report/README.md). Check which hole the drawing points to and how to recover the illustrated copy without another upload.
 
-This repo is the plugin and skill for Claude Code, Codex, Cursor and any agent that reads skills. The
-command the skill runs is the [`@getlinnk/cli`](https://www.npmjs.com/package/@getlinnk/cli) package on npm.
+Translate scanned documents, Word files, Excel workbooks and PowerPoint presentations using the [CLI](https://www.npmjs.com/package/@getlinnk/cli). For a completed job, ask your assistant to retrieve the file by ID. Layout can change. Check labels, numbers and images before sharing.
+
+## Connect to the hosted server
+
+Use `https://mcp.linnk.ai/mcp` in a compatible remote MCP client and sign in through the browser. [Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.LinnkLabs%2Flinnk/versions/latest) · [Assistant guide](https://linnk.ai/agents.md)
 
 ## Install
 
@@ -63,7 +63,7 @@ Files are encrypted in transit and at rest and every file is deleted automatical
 Linnk returns a file; it does not put your document's text into the agent's conversation.
 Policy: https://linnk.ai/privacy-policy/
 
-## MCP
+## Local MCP server
 
 There is also an MCP server, `@getlinnk/mcp-server` (tools `linnk_translate`, `linnk_get_status`,
 `linnk_get_result`, `linnk_upload`). It needs an API key from your Linnk account:
